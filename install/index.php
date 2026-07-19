@@ -20,7 +20,7 @@ class a_balykov_toolkit extends CModule
         $this->MODULE_DESCRIPTION = 'Developer toolkit for 1C-Bitrix';
 
         $this->PARTNER_NAME = 'Anton Balykov';
-        $this->PARTNER_URI = 'https://github.com/Balykov1987';
+        $this->PARTNER_URI = 'https://github.com/AntonBalykov';
     }
 
     public function DoInstall()
