@@ -1,0 +1,18 @@
+{
+  "name": "balykov/toolkit",
+  "description": "Developer toolkit for 1C-Bitrix",
+  "type": "bitrix-module",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Balykov\\Toolkit\\": "lib/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Anton Balykov",
+      "email": "balykov1987@gmail.com"
+    }
+  ],
+  "require": {}
+}
